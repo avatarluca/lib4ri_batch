@@ -1,0 +1,188 @@
+<?xml version="1.0"?>
+<mods xmlns="http://www.loc.gov/mods/v3" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <genre authorityURI="info:eu-repo/semantics" valueURI="info:eu-repo/semantics/conferenceObject">Proceedings Paper</genre>
+  <typeOfResource>text</typeOfResource>
+  <titleInfo>
+    <title>XML constructs for developing dynamic applications or towards a universal representation of particle accelerators in XML</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <namePart type="family">Chrin</namePart>
+    <namePart type="given">J.</namePart>
+    <alternativeName altType="formal_name">
+      <namePart>Jan Chrin</namePart>
+      <nameIdentifier type="authorId">psi-authors:2993</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:400</nameIdentifier>
+    <affiliation type="group">8412 ADOS</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <namePart type="family">Krempaska</namePart>
+    <namePart type="given">R.</namePart>
+    <alternativeName altType="formal_name">
+      <namePart>Renata Krempaska</namePart>
+      <nameIdentifier type="authorId">psi-authors:4872</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:512</nameIdentifier>
+    <affiliation type="group">8433 IT Infrastruktur</affiliation>
+    <affiliation type="section">Control Systems</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <namePart type="family">Lutz</namePart>
+    <namePart type="given">H.</namePart>
+    <alternativeName altType="formal_name">
+      <namePart>Lutz, Hubert</namePart>
+      <nameIdentifier type="authorId">psi-authors:2880</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:512</nameIdentifier>
+    <affiliation type="group">8433 IT Infrastruktur</affiliation>
+    <affiliation type="section">Control Systems</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <namePart type="family">Prekas</namePart>
+    <namePart type="given">G.</namePart>
+    <alternativeName altType="formal_name">
+      <namePart>G. Prekas, G.</namePart>
+      <nameIdentifier type="authorId">psi-authors:8227</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:697</nameIdentifier>
+    <affiliation type="group">0000 PSI</affiliation>
+    <affiliation type="section"></affiliation>
+    <affiliation type="department"></affiliation>
+    <affiliation type="division"></affiliation>
+  </name>
+  <name type="personal">
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <namePart type="family">Pelaia</namePart>
+    <namePart type="given">T.</namePart>
+    <alternativeName altType="formal_name">
+      <namePart></namePart>
+      <nameIdentifier type="authorId"></nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"></nameIdentifier>
+    <affiliation type="group"></affiliation>
+    <affiliation type="section"></affiliation>
+    <affiliation type="department"></affiliation>
+    <affiliation type="division"></affiliation>
+  </name>
+  <note type="corresponding author email"></note>
+  <note type="department descriptor"></note>
+  <name type="conference">2nd international particle accelerator conference (IPAC'11)</name>
+  <originInfo>
+    <place>
+      <placeTerm type="text">San Sebasti&#xE1;n, Spain</placeTerm>
+    </place>
+  </originInfo>
+  <originInfo>
+    <dateOther type="conferenceDate">September 4-9, 2011</dateOther>
+  </originInfo>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>IPAC 2011. 2nd international particle accelerator conference</title>
+    </titleInfo>
+    <editors/>
+    <originInfo>
+      <publisher>JACoW Publishing</publisher>
+      <place>
+        <placeTerm type="text">Geneva, Switzerland</placeTerm>
+      </place>
+    </originInfo>
+    <part>
+      <detail type="volume">
+        <number></number>
+      </detail>
+      <detail type="issue">
+        <number></number>
+      </detail>
+      <extent unit="pages">
+        <start>2295</start>
+        <end>2297</end>
+      </extent>
+    </part>
+    <relatedItem type="series">
+      <titleInfo>
+        <title></title>
+      </titleInfo>
+      <identifier type="issn"></identifier>
+    </relatedItem>
+    <name type="personal">
+      <role>
+        <roleTerm authority="marcrelator" type="text">editor</roleTerm>
+      </role>
+      <namePart type="family"></namePart>
+      <namePart type="given"></namePart>
+    </name>
+  </relatedItem>
+  <originInfo>
+    <dateIssued encoding="w3cdtf" keyDate="yes">2011</dateIssued>
+  </originInfo>
+  <originInfo>
+    <dateOther encoding="w3cdtf" type="reporting year"/>
+  </originInfo>
+  <subject>
+    <topic></topic>
+  </subject>
+  <abstract>A recognized practice in the development of high-level beam dynamics applications is to separate data parameters destined for the configuration of the application from the programming language domain. The contemporary approach is to generate input files that provide the configuration parameters in a structured data format specified by the Extensible Markup Language (XML), enhancing flexibility and simplifying code maintenance. Furthermore, a careful consideration to the form of XML syntactic constructs i.e. structured elements, attributes, etc., that map well to the various accelerator components, provides a basis for portability of configuration classes and high-level applications. This has been exemplified by the XAL application software package which initiated an XML description of the Standard Machine Format (SMF) accelerator object model. We have since adopted and optimized XML-SMF to provide an XML representation of both the Swiss Light Source (SLS) and the SwissFEL 250 MeV Injector Test Facility. We demonstrate how a common set of XML constructs allows us to deploy the same, example orbit display application at both facilities. Our experience leads us to advocate a &lt;em&gt;Universal Machine Format&lt;/em&gt; (&lt;em&gt;UMF&lt;/em&gt;) that encompasses an all-inclusive XML vocabulary for the management of particle accelerator information pertaining to beam dynamics applications.</abstract>
+  <identifier type="isbn">978-92-9083-366-6</identifier>
+  <identifier type="doi"></identifier>
+  <identifier type="uri">https://accelconf.web.cern.ch/ipac2011/html/wepc.htm</identifier>
+  <identifier type="ut"></identifier>
+  <identifier type="scopus">2-s2.0-84885702559</identifier>
+  <identifier type="pmid"></identifier>
+  <identifier type="local"></identifier>
+  <note type="peer review"></note>
+  <language>
+    <languageTerm type="code" authority="iso639-3">eng</languageTerm>
+  </language>
+  <note type="duo_proposal_ID"></note>
+  <relatedItem type="otherType">
+    <identifier type="uri"/>
+  </relatedItem>
+  <extension>
+    <titlePlain>XML constructs for developing dynamic applications or towards a universal representation of particle accelerators in XML</titlePlain>
+    <abstractPlain>A recognized practice in the development of high-level beam dynamics applications is to separate data parameters destined for the configuration of the application from the programming language domain. The contemporary approach is to generate input files that provide the configuration parameters in a structured data format specified by the Extensible Markup Language (XML), enhancing flexibility and simplifying code maintenance. Furthermore, a careful consideration to the form of XML syntactic constructs i.e. structured elements, attributes, etc., that map well to the various accelerator components, provides a basis for portability of configuration classes and high-level applications. This has been exemplified by the XAL application software package which initiated an XML description of the Standard Machine Format (SMF) accelerator object model. We have since adopted and optimized XML-SMF to provide an XML representation of both the Swiss Light Source (SLS) and the SwissFEL 250 MeV Injector Test Facility. We demonstrate how a common set of XML constructs allows us to deploy the same, example orbit display application at both facilities. Our experience leads us to advocate a Universal Machine Format (UMF) that encompasses an all-inclusive XML vocabulary for the management of particle accelerator information pertaining to beam dynamics applications.</abstractPlain>
+    <originalAuthorList></originalAuthorList>
+    <fundingReferences>
+      <fundingReference>
+        <funderName></funderName>
+        <funderIdentifier funderIdentifierType="Crossref_Funder"></funderIdentifier>
+        <fundingStream></fundingStream>
+        <awardTitle></awardTitle>
+        <awardNumber></awardNumber>
+      </fundingReference>
+    </fundingReferences>
+    <researchFacilities>
+      <researchFacility>
+        <facility></facility>
+        <beamline></beamline>
+      </researchFacility>
+    </researchFacilities>
+  </extension>
+  <note type="additional information"></note>
+  <note type="notes_lib4ri"></note>
+  <note type="group"></note>
+  <note type="laboratory"></note>
+  <note type="department"></note>
+  <note type="quality_control">Yes</note>
+  <note type="quality_control_ID">sc</note>
+</mods>

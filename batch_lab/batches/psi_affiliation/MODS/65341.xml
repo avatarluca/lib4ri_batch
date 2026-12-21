@@ -1,0 +1,421 @@
+<?xml version="1.0"?>
+<mods xmlns="http://www.loc.gov/mods/v3" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <titleInfo>
+    <title>Progress report on the SwissFEL injector test facility</title>
+  </titleInfo>
+  <identifier type="isbn">978-3-95450-115-1</identifier>
+  <identifier type="doi"></identifier>
+  <identifier type="scopus">2-s2.0-84885646613</identifier>
+  <identifier type="pmid"></identifier>
+  <language>
+    <languageTerm type="code" authority="iso639-3">eng</languageTerm>
+  </language>
+  <name type="personal" usage="primary">
+    <namePart type="family">Schietinger</namePart>
+    <namePart type="given">T.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Thomas Schietinger</namePart>
+      <nameIdentifier type="authorId">psi-authors:5700</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:398</nameIdentifier>
+    <affiliation type="group">8410 Beschleunigerkonzepte</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Aiba</namePart>
+    <namePart type="given">M.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Masamitsu Aiba</namePart>
+      <nameIdentifier type="authorId">psi-authors:4038</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:400</nameIdentifier>
+    <affiliation type="group">8412 ADOS</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Bettoni</namePart>
+    <namePart type="given">S.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Simona Bettoni</namePart>
+      <nameIdentifier type="authorId">psi-authors:5380</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:401</nameIdentifier>
+    <affiliation type="group">8413 SwissFEL Strahldynamik</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Beutner</namePart>
+    <namePart type="given">B.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Bolko Beutner</namePart>
+      <nameIdentifier type="authorId">psi-authors:1653</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:401</nameIdentifier>
+    <affiliation type="group">8413 SwissFEL Strahldynamik</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Csatari Divall</namePart>
+    <namePart type="given">M.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Marta Csatari Divall</namePart>
+      <nameIdentifier type="authorId">psi-authors:3948</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:574</nameIdentifier>
+    <affiliation type="group">1611 SwissFEL Cathode and Seeting Lasers</affiliation>
+    <affiliation type="section">Accelerator</affiliation>
+    <affiliation type="department">Grossprojekte PSI</affiliation>
+    <affiliation type="division">Paul Scherrer Institute PSI</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Doshekenov</namePart>
+    <namePart type="given">K.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>K. Doshekenov</namePart>
+      <nameIdentifier type="authorId">psi-authors:10466</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:697</nameIdentifier>
+    <affiliation type="group">0000 PSI</affiliation>
+    <affiliation type="section"></affiliation>
+    <affiliation type="department"></affiliation>
+    <affiliation type="division"></affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Du</namePart>
+    <namePart type="given">Y.-C.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Y.-C. Du</namePart>
+      <nameIdentifier type="authorId">psi-authors:10467</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:697</nameIdentifier>
+    <affiliation type="group">0000 PSI</affiliation>
+    <affiliation type="section"></affiliation>
+    <affiliation type="department"></affiliation>
+    <affiliation type="division"></affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Guetg</namePart>
+    <namePart type="given">M.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Marc Guetg</namePart>
+      <nameIdentifier type="authorId">psi-authors:3702</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:401</nameIdentifier>
+    <affiliation type="group">8413 SwissFEL Strahldynamik</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Hauri</namePart>
+    <namePart type="given">C.P.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Christoph P. Hauri</namePart>
+      <nameIdentifier type="authorId">psi-authors:1865</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:365</nameIdentifier>
+    <affiliation type="group">1600 Grossprojekte PSI</affiliation>
+    <affiliation type="section"></affiliation>
+    <affiliation type="department">Grossprojekte PSI</affiliation>
+    <affiliation type="division">Paul Scherrer Institute PSI</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Ischebeck</namePart>
+    <namePart type="given">R.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Rasmus Ischebeck</namePart>
+      <nameIdentifier type="authorId">psi-authors:4848</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:412</nameIdentifier>
+    <affiliation type="group">8446 Fortgeschrittene Instrumentierung</affiliation>
+    <affiliation type="section">Diagnostik</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Le Pimpec</namePart>
+    <namePart type="given">F.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Frederic Le Pimpec</namePart>
+      <nameIdentifier type="authorId">psi-authors:2556</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:401</nameIdentifier>
+    <affiliation type="group">8413 SwissFEL Strahldynamik</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Milas</namePart>
+    <namePart type="given">N.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Natalia Milas</namePart>
+      <nameIdentifier type="authorId">psi-authors:4374</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:400</nameIdentifier>
+    <affiliation type="group">8412 ADOS</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Orlandi</namePart>
+    <namePart type="given">G.L.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Gian L. Orlandi</namePart>
+      <nameIdentifier type="authorId">psi-authors:2641</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:412</nameIdentifier>
+    <affiliation type="group">8446 Fortgeschrittene Instrumentierung</affiliation>
+    <affiliation type="section">Diagnostik</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Pedrozzi</namePart>
+    <namePart type="given">M.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Marco Pedrozzi</namePart>
+      <nameIdentifier type="authorId">psi-authors:3766</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:366</nameIdentifier>
+    <affiliation type="group">1610 Accelerator</affiliation>
+    <affiliation type="section">Accelerator</affiliation>
+    <affiliation type="department">Grossprojekte PSI</affiliation>
+    <affiliation type="division">Paul Scherrer Institute PSI</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Peier</namePart>
+    <namePart type="given">P.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Peter Peier</namePart>
+      <nameIdentifier type="authorId">psi-authors:4670</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:412</nameIdentifier>
+    <affiliation type="group">8446 Fortgeschrittene Instrumentierung</affiliation>
+    <affiliation type="section">Diagnostik</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Prat</namePart>
+    <namePart type="given">E.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Eduard Prat</namePart>
+      <nameIdentifier type="authorId">psi-authors:2241</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:397</nameIdentifier>
+    <affiliation type="group">8400 Accelerator Concepts and Development</affiliation>
+    <affiliation type="section"></affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Reiche</namePart>
+    <namePart type="given">S.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Sven Reiche</namePart>
+      <nameIdentifier type="authorId">psi-authors:5577</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:401</nameIdentifier>
+    <affiliation type="group">8413 SwissFEL Strahldynamik</affiliation>
+    <affiliation type="section">Beschleunigerkonzepte</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Smit</namePart>
+    <namePart type="given">B.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Bennie Smit</namePart>
+      <nameIdentifier type="authorId">psi-authors:1602</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:412</nameIdentifier>
+    <affiliation type="group">8446 Fortgeschrittene Instrumentierung</affiliation>
+    <affiliation type="section">Diagnostik</affiliation>
+    <affiliation type="department">Accelerator Concepts and Development ABK</affiliation>
+    <affiliation type="division">Accelerator Science and Engineering CAS</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Trisorio</namePart>
+    <namePart type="given">A.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Alexandre Trisorio</namePart>
+      <nameIdentifier type="authorId">psi-authors:1196</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:574</nameIdentifier>
+    <affiliation type="group">1611 SwissFEL Cathode and Seeting Lasers</affiliation>
+    <affiliation type="section">Accelerator</affiliation>
+    <affiliation type="department">Grossprojekte PSI</affiliation>
+    <affiliation type="division">Paul Scherrer Institute PSI</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Vicario</namePart>
+    <namePart type="given">C.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Carlo Vicario</namePart>
+      <nameIdentifier type="authorId">psi-authors:1703</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:574</nameIdentifier>
+    <affiliation type="group">1611 SwissFEL Cathode and Seeting Lasers</affiliation>
+    <affiliation type="section">Accelerator</affiliation>
+    <affiliation type="department">Grossprojekte PSI</affiliation>
+    <affiliation type="division">Paul Scherrer Institute PSI</affiliation>
+  </name>
+  <subject>
+    <topic></topic>
+  </subject>
+  <abstract>The SwissFEL injector test facility at the Paul Scherrer Institute is the principal test bed and demonstration plant for the SwissFEL project, which aims at realizing a hard-X-ray Free Electron Laser by 2017. The RF photoinjector facility has been in operation since 2010 and has recently reached its design energy of 250 MeV. A newly installed movable magnetic chicane allows longitudinal bunch compression studies. We report on the first experience with the bunch compressor and present the latest results of projected and slice emittance measurements.</abstract>
+  <originInfo>
+    <place>
+      <placeTerm type="text">New Orleans</placeTerm>
+    </place>
+  </originInfo>
+  <originInfo>
+    <dateOther type="conferenceDate">May 20-25, 2012</dateOther>
+  </originInfo>
+  <name type="conference">3rd international particle accelerator conference 2012, IPAC 2012</name>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Proceedings of IPAC2012</title>
+    </titleInfo>
+    <relatedItem type="series">
+      <titleInfo>
+        <title></title>
+      </titleInfo>
+      <identifier type="issn"></identifier>
+    </relatedItem>
+    <part>
+      <detail type="volume">
+        <number></number>
+      </detail>
+      <detail type="issue">
+        <number></number>
+      </detail>
+      <extent unit="pages">
+        <start>1747</start>
+        <end>1749</end>
+      </extent>
+    </part>
+    <originInfo>
+      <publisher>IEEE</publisher>
+      <place>
+        <placeTerm type="text">Piscataway</placeTerm>
+      </place>
+    </originInfo>
+    <name type="personal">
+      <role>
+        <roleTerm authority="marcrelator" type="text">editor</roleTerm>
+      </role>
+      <namePart type="family"></namePart>
+      <namePart type="given"></namePart>
+    </name>
+  </relatedItem>
+  <originInfo>
+    <dateIssued encoding="w3cdtf" keyDate="yes">2012</dateIssued>
+  </originInfo>
+  <note type="quality_control_ID">sco tk</note>
+  <note type="quality_control">Yes</note>
+  <extension>
+    <fundingReferences>
+      <fundingReference>
+        <funderName></funderName>
+        <funderIdentifier funderIdentifierType="Crossref_Funder"></funderIdentifier>
+        <fundingStream></fundingStream>
+        <awardTitle></awardTitle>
+        <awardNumber></awardNumber>
+      </fundingReference>
+    </fundingReferences>
+    <researchFacilities>
+      <researchFacility>
+        <facility></facility>
+        <beamline></beamline>
+      </researchFacility>
+    </researchFacilities>
+    <titlePlain>Progress report on the SwissFEL injector test facility</titlePlain>
+    <abstractPlain>The SwissFEL injector test facility at the Paul Scherrer Institute is the principal test bed and demonstration plant for the SwissFEL project, which aims at realizing a hard-X-ray Free Electron Laser by 2017. The RF photoinjector facility has been in operation since 2010 and has recently reached its design energy of 250 MeV. A newly installed movable magnetic chicane allows longitudinal bunch compression studies. We report on the first experience with the bunch compressor and present the latest results of projected and slice emittance measurements.</abstractPlain>
+    <originalAuthorList></originalAuthorList>
+  </extension>
+  <genre authorityURI="info:eu-repo/semantics" valueURI="info:eu-repo/semantics/conferenceObject">Proceedings Paper</genre>
+  <typeOfResource>text</typeOfResource>
+  <note type="corresponding author email"></note>
+  <note type="department descriptor"></note>
+  <identifier type="uri">https://accelconf.web.cern.ch/IPAC2012/html/tuppp.htm</identifier>
+  <identifier type="ut"></identifier>
+  <identifier type="local"></identifier>
+  <note type="peer review"></note>
+  <note type="duo_proposal_ID"></note>
+  <note type="additional information"></note>
+  <note type="notes_lib4ri"></note>
+  <note type="group"></note>
+  <note type="laboratory"></note>
+  <note type="department"></note>
+</mods>
