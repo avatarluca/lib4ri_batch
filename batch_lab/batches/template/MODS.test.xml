@@ -1,0 +1,376 @@
+<?xml version="1.0"?>
+<mods xmlns="http://www.loc.gov/mods/v3" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <titleInfo>
+    <title>Strengths-weaknesses-opportunities-threats analysis of online adaptive particle therapy: roadmap to broadscale clinical implementation</title>
+  </titleInfo>
+  <originInfo>
+    <dateIssued encoding="w3cdtf" keyDate="yes"></dateIssued>
+  </originInfo>
+  <identifier type="doi">10.1016/j.ejmp.2026.107354</identifier>
+  <identifier type="scopus">2-s2.0-105060003204</identifier>
+  <identifier type="pmid">43166299</identifier>
+  <name type="personal" usage="primary">
+    <namePart type="family">Nenoff</namePart>
+    <namePart type="given">Lena</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Trnkov&#xE1;</namePart>
+    <namePart type="given">Petra</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Bertini</namePart>
+    <namePart type="given">Federica</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Engeseth</namePart>
+    <namePart type="given">Grete M.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Longarino</namePart>
+    <namePart type="given">Friderike K.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">L&#xF8;nne</namePart>
+    <namePart type="given">Per Ivar</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Molinelli</namePart>
+    <namePart type="given">Silvia</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Mortensen</namePart>
+    <namePart type="given">Hanna R.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Oliveira</namePart>
+    <namePart type="given">Andreia Maia</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Andreia C. Maia Oliveira</namePart>
+      <nameIdentifier type="authorId">psi-authors:10741</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:753</nameIdentifier>
+    <affiliation type="group">1716 Clinical Medical Physics</affiliation>
+    <affiliation type="section">Clinical Operation</affiliation>
+    <affiliation type="department">Center for Proton Therapy ZPT</affiliation>
+    <affiliation type="division">Paul Scherrer Institute PSI</affiliation>
+  </name>
+  <name type="personal">
+    <namePart type="family">Pirrone</namePart>
+    <namePart type="given">Giovanni</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Placidi</namePart>
+    <namePart type="given">Lorenzo</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">St&#xFC;tzer</namePart>
+    <namePart type="given">Kristin</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Thariat</namePart>
+    <namePart type="given">Juliette</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Unipan</namePart>
+    <namePart type="given">Mirko</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">van Weerd</namePart>
+    <namePart type="given">Eva</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Simoes</namePart>
+    <namePart type="given">Rita</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Populaire</namePart>
+    <namePart type="given">Pieter</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart/>
+      <nameIdentifier type="authorId"/>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id"/>
+    <affiliation type="group"/>
+    <affiliation type="section"/>
+    <affiliation type="department"/>
+    <affiliation type="division"/>
+  </name>
+  <name type="personal">
+    <namePart type="family">Albertini</namePart>
+    <namePart type="given">Francesca</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="text">author</roleTerm>
+    </role>
+    <alternativeName altType="formal_name">
+      <namePart>Francesca Albertini</namePart>
+      <nameIdentifier type="authorId">psi-authors:2499</nameIdentifier>
+    </alternativeName>
+    <nameIdentifier type="organizational unit id">psi-units:31</nameIdentifier>
+    <affiliation type="group">1720 Physics Research and Support</affiliation>
+    <affiliation type="section">Physics Research and Support</affiliation>
+    <affiliation type="department">Center for Proton Therapy ZPT</affiliation>
+    <affiliation type="division">Paul Scherrer Institute PSI</affiliation>
+  </name>
+  <subject>
+    <topic/>
+    <topic>online adaptive particle therapy</topic>
+    <topic>inter-fractional changes</topic>
+    <topic>SWOT</topic>
+    <topic>roadmap</topic>
+  </subject>
+  <abstract>Background and purpose The evolving clinical evidence for a benefit of plan adaptation in radiotherapy leads to an increasing interest in online-adaptive particle therapy (OAPT), resulting in the first clinical implementations. Currently, many centres are actively working on OAPT development and implementation. A strengths, weaknesses, opportunities, threats (SWOT) analysis was performed as the baseline to understand the current OAPT technology readiness and to show the roadmap for a widespread clinical implementation of OAPT. Material and methods Within a multidisciplinary team of 4 radiation oncologists, 11 medical physicists and 3 radiation therapists (RTT) from 11 European centres, a SWOT analysis was performed and discussed. Based on the findings and discussions, next steps were identified to enable OAPT in clinical practice. Results The SWOT comprised 9 major topics: imaging, contours, planning, quality assurance, dose/outcome, automated workflow, resources, RTT-role and new treatment concepts. No major showstoppers were identified that are likely to prevent the widespread implementation of OAPT. Several weaknesses and minor threats were identified, for example regarding the RTT-driven workflow, distribution of responsibilities, education and training and in-room imaging. The major opportunities are the smaller margins, reduced side effects, new treatment concepts and clinical trials, a more efficient use of resources and automatized workflows, which will benefit radiotherapy in general. Next steps for each category were summarized as a roadmap. Conclusion SWOT provided a strategic overview essential for understanding how to maximize the benefits and minimize the risks of OAPT. For each category, the necessary next steps were identified.</abstract>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Physica Medica</title>
+    </titleInfo>
+    <titleInfo type="abbreviated">
+      <title>Phys. Med.</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Elsevier</publisher>
+    </originInfo>
+    <identifier type="journal id">journals:4446</identifier>
+    <identifier type="issn">1120-1797</identifier>
+    <identifier type="e-issn">1724-191X</identifier>
+    <part>
+      <detail type="volume">
+        <number>153</number>
+      </detail>
+      <detail type="issue">
+        <number/>
+      </detail>
+      <extent unit="page">
+        <start>107354 (6 pp.)</start>
+        <end/>
+      </extent>
+    </part>
+  </relatedItem>
+  <note type="quality_control_ID">sco</note>
+  <note type="quality_control">Yes</note>
+  <extension>
+    <fundingReferences>
+      <fundingReference>
+        <funderName/>
+        <funderIdentifier funderIdentifierType="Crossref_Funder"/>
+        <fundingStream/>
+        <awardTitle/>
+        <awardNumber/>
+      </fundingReference>
+    </fundingReferences>
+    <researchFacilities>
+      <researchFacility>
+        <facility/>
+        <beamline/>
+      </researchFacility>
+    </researchFacilities>
+    <titlePlain>Strengths-weaknesses-opportunities-threats analysis of online adaptive particle therapy: roadmap to broadscale clinical implementation</titlePlain>
+    <abstractPlain>Background and purpose The evolving clinical evidence for a benefit of plan adaptation in radiotherapy leads to an increasing interest in online-adaptive particle therapy (OAPT), resulting in the first clinical implementations. Currently, many centres are actively working on OAPT development and implementation. A strengths, weaknesses, opportunities, threats (SWOT) analysis was performed as the baseline to understand the current OAPT technology readiness and to show the roadmap for a widespread clinical implementation of OAPT. Material and methods Within a multidisciplinary team of 4 radiation oncologists, 11 medical physicists and 3 radiation therapists (RTT) from 11 European centres, a SWOT analysis was performed and discussed. Based on the findings and discussions, next steps were identified to enable OAPT in clinical practice. Results The SWOT comprised 9 major topics: imaging, contours, planning, quality assurance, dose/outcome, automated workflow, resources, RTT-role and new treatment concepts. No major showstoppers were identified that are likely to prevent the widespread implementation of OAPT. Several weaknesses and minor threats were identified, for example regarding the RTT-driven workflow, distribution of responsibilities, education and training and in-room imaging. The major opportunities are the smaller margins, reduced side effects, new treatment concepts and clinical trials, a more efficient use of resources and automatized workflows, which will benefit radiotherapy in general. Next steps for each category were summarized as a roadmap. Conclusion SWOT provided a strategic overview essential for understanding how to maximize the benefits and minimize the risks of OAPT. For each category, the necessary next steps were identified.</abstractPlain>
+    <originalAuthorList/>
+  </extension>
+  <genre authorityURI="info:eu-repo/semantics" valueURI="info:eu-repo/semantics/article">Journal Article</genre>
+  <typeOfResource>text</typeOfResource>
+  <note type="corresponding_author_4RI">No</note>
+  <note type="corresponding author email"/>
+  <note type="department descriptor"/>
+  <identifier type="uri"/>
+  <identifier type="ut"/>
+  <identifier type="openalex">W7250218419</identifier>
+  <identifier type="local"/>
+  <note type="peer review">Yes</note>
+  <language>
+    <languageTerm type="code" authority="iso639-3">eng</languageTerm>
+  </language>
+  <note type="publicationStatus">Published</note>
+  <note type="duo_proposal_ID"/>
+  <note type="additional information">#hybrid</note>
+  <note type="notes_lib4ri"/>
+  <note type="group"/>
+  <note type="laboratory"/>
+  <note type="department"/>
+</mods>
